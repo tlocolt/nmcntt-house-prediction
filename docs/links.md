@@ -13,7 +13,7 @@
 - Báo cáo tuần 03:
 - Video demo tuần 03:
 
-- ## Week 04
+## Week 04
 - Báo cáo tuần 04:
 - Video demo tuần 04:
 
