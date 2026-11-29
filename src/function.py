@@ -2,7 +2,7 @@ from pathlib import Path
 import pandas as pd
 from sklearn.model_selection import train_test_split
 
-ROOT = Path(__file__).resolve().parent
+ROOT = Path(__file__).resolve().parent.parent
 DATA_PATH = ROOT / "data" / "real_estate.csv"
 MODEL_PATH = ROOT / "model" / "model.joblib"
 
@@ -13,7 +13,7 @@ COLUMNS = {
     "X4 number of convenience stores": "stores_number",
     "X5 latitude": "latitude",
     "X6 longitude": "longitude",
-    "Y house price of unit area": "house_price"
+    "Y house price of unit area": "price"
 }
 TARGET = "price"
 FEATURES = [name for name in COLUMNS.values() if name != TARGET]
@@ -34,6 +34,6 @@ def data_split(data):
     return train_test_split(
         data[FEATURES],
         data[TARGET],
-        test_size = 0.9,
+        test_size = 0.2,
         random_state = 42
     )
