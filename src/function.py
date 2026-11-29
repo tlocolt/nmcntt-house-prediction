@@ -5,7 +5,7 @@ from sklearn.model_selection import train_test_split
 ROOT = Path(__file__).resolve().parent.parent
 DATA_PATH = ROOT / "data" / "real_estate.csv"
 MODEL_PATH = ROOT / "model" / "model.joblib"
-
+OUTPUT_DIRECTION = ROOT / "outputs"
 COLUMNS = {
     "X1 transaction date": "transaction_date",
     "X2 house age": "house_age",
