@@ -19,7 +19,7 @@ TARGET = "price"
 FEATURES = [name for name in COLUMNS.values() if name != TARGET]
 #define functions using for loading, cleaning and splitting data
 def load_raw_data(path = DATA_PATH):
-    if not Path(path).exists:
+    if not Path(path).exists():
         raise SystemError(f"Data file not found: {path}")
     return pd.read_csv(path)
 
