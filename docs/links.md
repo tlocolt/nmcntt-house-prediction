@@ -6,11 +6,11 @@
 
 
 ## Week 01
-
+- Báo cáo tuần 01:
 - Video demo tuần 01: https://youtu.be/6fwRJEIcXnk
 
 ## Week 02
-
+- Báo cáo tuần 02:
 - Video demo tuần 02: https://www.youtube.com/watch?v=vYSkrZWhoAA
 
 ## Week 03
