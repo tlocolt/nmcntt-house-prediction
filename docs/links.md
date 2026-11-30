@@ -21,11 +21,6 @@
 
 ## Week 03
 - Báo cáo tuần 03:
-  Các yêu cầu `(100% hoàn thành)`:
-  1. Bổ sung thư viện lưu trữ mô hình `(hoàn thành)`: Cài đặt thêm thư viện `joblib` để đóng gói mô hình sau khi huấn luyện trong `src/train.py`.
-  2. Xây dựng Pipeline huấn luyện `(hoàn thành)`: Đóng gói bước chuẩn hóa `StandardScaler()` (từ hàm `build()` trong `preprocess.py`) cùng mô hình hồi quy vào `sklearn.pipeline.Pipeline` nhằm tránh rò rỉ dữ liệu (data leakage).
-  3. Đánh giá chéo 5-Fold Cross-Validation `(hoàn thành)`: Chia tập Train (`331 mẫu`) thành 5 phần bằng `KFold(n_splits=5, shuffle=True, random_state=42)` để đối chiếu mô hình cơ sở `DummyRegressor(strategy="mean")` (`MAE = 10.7036`, `RMSE = 13.6420`, `R2 = -0.0255`) với `LinearRegression()` (`MAE = 6.5453`, `RMSE = 9.1109`, `R2 = 0.5478`).
-  4. Huấn luyện và đóng gói mô hình `(hoàn thành)`: Huấn luyện `LinearRegression` trên toàn bộ `331 mẫu` Train, xuất kết quả ra `outputs/week3_csv_result.csv`, `outputs/week3_coefficient.csv` và lưu mô hình kèm biên giá trị (`ranges`), trung vị (`medians`) vào `model/model.joblib`.
 - Video demo tuần 03:
 
 ## Week 04
