@@ -10,18 +10,21 @@ def build():
     return [("scale", StandardScaler())]
 def main():
     raw = load_raw_data()
+    #print missing values and duplicates
     print("Missing values:", raw.isna().sum().sum())
     print("Duplicate rows:", raw.drop(columns = "No").duplicated().sum())
     X_train, X_test, y_train, y_test = data_split(data_clean(raw))
     train = X_train.assign(**{TARGET: y_train}) 
+    #using the first quartile and third quartile to find outliers
     q1 = train[TARGET].quantile(0.25)
     q3 = train[TARGET].quantile(0.75)
     iqr = q3 - q1
-    outliers = train[(train[TARGET] < q1 - 1.5 * iqr) |
-                     (train[TARGET] > q3 + 1.5 * iqr)]
+    outliers = train[(train[TARGET] < q1 - 1.5 * iqr) | (train[TARGET] > q3 + 1.5 * iqr)]
     print("\nOutlier prices:", outliers[TARGET].tolist()) 
+    #calculate the correlation
     print("\nCorrelation with price:")
     print(train.corr()[TARGET].drop(TARGET).sort_values().round(2).to_string())
+    #generate and export figure
     OUTPUT_DIRECTION.mkdir(exist_ok = True)
     plt.scatter(train["mrt_distance"], train[TARGET], s = 15)
     plt.title("MRT distance vs house price")
@@ -29,6 +32,7 @@ def main():
     plt.ylabel("Price per unit area")
     plt.savefig(OUTPUT_DIRECTION / "mrt_vs_price.png")
     plt.close() 
+    #scale the features, rebuild data and export them
     scaler = StandardScaler()
     X_train_scaled = scaler.fit_transform(X_train)   
     X_test_scaled = scaler.transform(X_test)       
