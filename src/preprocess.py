@@ -40,6 +40,8 @@ def main():
                                    columns = X_train.columns,
                                    index = X_train.index)
     train_processed[TARGET] = y_train  
+    mask = train_processed[TARGET].between(q1 - 1.5 * iqr, q3 + 1.5 * iqr)
+    train_processed = train_processed[mask]
     test_processed = pd.DataFrame(X_test_scaled,
                                   columns = X_test.columns,
                                   index = X_test.index)
