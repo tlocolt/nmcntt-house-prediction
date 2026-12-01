@@ -2,12 +2,11 @@ import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 import pandas as pd
-from sklearn.preprocessing import StandardScaler
+from sklearn.preprocessing import MinMaxScaler
 
-from function import (OUTPUT_DIRECTION, TARGET, data_clean, data_split,
-                      load_raw_data)
+from function import (OUTPUT_DIRECTION, TARGET, data_clean, data_split, load_raw_data)
 def build(): 
-    return [("scale", StandardScaler())]
+    return [("scale", MinMaxScaler())]
 def main():
     raw = load_raw_data()
     #print missing values and duplicates
@@ -33,15 +32,13 @@ def main():
     plt.savefig(OUTPUT_DIRECTION / "mrt_vs_price.png")
     plt.close() 
     #scale the features, rebuild data and export them
-    scaler = StandardScaler()
+    scaler = MinMaxScaler()
     X_train_scaled = scaler.fit_transform(X_train)   
     X_test_scaled = scaler.transform(X_test)       
     train_processed = pd.DataFrame(X_train_scaled,
                                    columns = X_train.columns,
                                    index = X_train.index)
     train_processed[TARGET] = y_train  
-    mask = train_processed[TARGET].between(q1 - 1.5 * iqr, q3 + 1.5 * iqr)
-    train_processed = train_processed[mask]
     test_processed = pd.DataFrame(X_test_scaled,
                                   columns = X_test.columns,
                                   index = X_test.index)
