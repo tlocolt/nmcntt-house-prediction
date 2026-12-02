@@ -6,8 +6,10 @@
 [NMCNTT-HousePrediction-ProjectPlan](https://www.overleaf.com/project/6b0b3cdc81ea1299bbdb60c8/share#1c222810de933f477c869e171397f3744b241d6ead89df8b)
 
 ### Project report
-- **Weekly progress report:** [NMCNTT-HousePrediction-WeeklyReport](https://www.overleaf.com/project/6b0d8fbf25c4612416bad2dd/share#e7686f0c2277ea162e991c61270bce0ef9c7dc5cd9af27ec)
-[NMCNTT-HousePrediction-WeeklyReportV2](https://www.overleaf.com/project/6b0df90ab19df35f15f5b1fc/share#d5c70a9b6e7ea823d8dfdc4d41c5f8cb746108f19459305e)
+- **Weekly progress report:**
+[NMCNTT-HousePrediction-WeeklyReportWEEK1](https://www.overleaf.com/project/6b0df90ab19df35f15f5b1fc/share#d5c70a9b6e7ea823d8dfdc4d41c5f8cb746108f19459305e)
+
+[NMCNTT-HousePrediction-WeeklyReportWEEK2](https://www.overleaf.com/project/6b0fcc246e78a8551a8d1121/share#3e3e3f8ef5ff33f1a26dac8aadc815b4e27d9b87b0fa8bb9)
 - **Final report:** [NMCNTT-HousePrediction-FinalReport]()
 
 ### User manual (Hướng dẫn sử dụng)
