@@ -7,6 +7,7 @@
 
 ### Project report
 - **Weekly progress report:**
+
 [NMCNTT-HousePrediction-WeeklyReportWEEK1](https://www.overleaf.com/project/6b0df90ab19df35f15f5b1fc/share#d5c70a9b6e7ea823d8dfdc4d41c5f8cb746108f19459305e)
 
 [NMCNTT-HousePrediction-WeeklyReportWEEK2](https://www.overleaf.com/project/6b0fcc246e78a8551a8d1121/share#3e3e3f8ef5ff33f1a26dac8aadc815b4e27d9b87b0fa8bb9)
