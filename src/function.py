@@ -1,7 +1,7 @@
 from pathlib import Path
 import pandas as pd
 from sklearn.model_selection import train_test_split
-#define paths and columns
+#define path
 ROOT = Path(__file__).resolve().parent.parent
 DATA_PATH = ROOT / "data" / "real_estate.csv"
 MODEL_PATH = ROOT / "model" / "model.joblib"
@@ -17,7 +17,7 @@ COLUMNS = {
 }
 TARGET = "price"
 FEATURES = [name for name in COLUMNS.values() if name != TARGET]
-#define functions using for loading, cleaning and splitting data
+
 def load_raw_data(path = DATA_PATH):
     if not Path(path).exists():
         raise SystemError(f"Data file not found: {path}")
