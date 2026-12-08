@@ -18,24 +18,22 @@ class Scaler:
 def build(): 
     return [("scale", Scaler())]
 def main():
+    #scale raw data, split and export csv file
     raw = load_raw_data()
-    X_train, X_test, y_train, y_test = data_split(data_clean(raw))
-    train = X_train.assign(**{TARGET: y_train}) 
-    #scale the features, rebuild data and export them
+    cleaned = data_clean(raw) 
     scaler = Scaler()
-    X_train_scaled = scaler.fit_transform(X_train)   
-    X_test_scaled = scaler.transform(X_test)  
-    scaler2 = Scaler() 
-    y_train_scaled = scaler2.fit_transform(np.array(y_train).reshape(-1, 1))
-    y_test_scaled = scaler2.transform(np.array(y_test).reshape(-1, 1))    
-    train_processed = pd.DataFrame(X_train_scaled,
+    scaled_data = pd.DataFrame(scaler.fit_transform(cleaned),
+                               columns = cleaned.columns,
+                               index = cleaned.index)
+    X_train, X_test, y_train, y_test = data_split(scaled_data) 
+    train_processed = pd.DataFrame(X_train,
                                    columns = X_train.columns,
                                    index = X_train.index)
-    train_processed[TARGET] = y_train_scaled  
-    test_processed = pd.DataFrame(X_test_scaled,
+    train_processed[TARGET] = y_train 
+    test_processed = pd.DataFrame(X_test,
                                   columns = X_test.columns,
                                   index = X_test.index)
-    test_processed[TARGET] = y_test_scaled
+    test_processed[TARGET] = y_test
     pd.set_option("display.width", 200) 
     print("\nPreprocessed training data:")
     print(train_processed.round(3).to_string(index = False))
@@ -43,6 +41,7 @@ def main():
     print("\nPreprocessed test data:")
     print(test_processed.round(3).to_string(index = False))
     print("Shape:", test_processed.shape) 
+    OUTPUT_DIRECTION.mkdir(exist_ok=True)
     train_processed.to_csv(OUTPUT_DIRECTION / "train_processed.csv", index = False)
     test_processed.to_csv(OUTPUT_DIRECTION / "test_processed.csv", index = False)
 
