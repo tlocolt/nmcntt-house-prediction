@@ -12,11 +12,7 @@ def main():
     scaled = cleaned.copy()
     scaled[FEATURES] = scaler.fit_transform(cleaned[FEATURES])
     X_train, X_test, y_train, y_test = data_split(scaled)
-    models = KNN(k = 18)
-    result_model = models.fit(X_train, y_train)
-    OUTPUT_DIRECTION.mkdir(exist_ok = True)
-    MODEL_PATH.parent.mkdir(parents=True, exist_ok=True)
-
+    
     karray = [i for i in range(1, 21)]
     results = []
     for i in karray:
@@ -35,7 +31,11 @@ def main():
 
     best = min(results, key = lambda r: r[2])
     print(f"\nBest k = {best[0]} (RMSE = {best[2]:.4f})")
-
+    
+    models = KNN(k = best[0])
+    result_model = models.fit(X_train, y_train)
+    OUTPUT_DIRECTION.mkdir(exist_ok = True)
+    MODEL_PATH.parent.mkdir(parents=True, exist_ok=True)
     joblib.dump({
         "name": "KNN",
         "model": result_model,
