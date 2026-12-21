@@ -21,25 +21,20 @@ def main():
     results = []
     for i in karray:
         md = KNN(k = i)
-        res = md.fit(X_train, y_train)
-        y_train_pred = res.predict(X_train)
+        res = md.fit(X_train, y_train) 
         y_test_pred = res.predict(X_test)
         test_err = y_test - y_test_pred
         test_err2 = test_err ** 2
         mse_test = np.mean(test_err2)
-        rmse_test = np.sqrt(mse_test)
-        train_err = y_train - y_train_pred
-        train_err2 = train_err ** 2
-        mse_train = np.mean(train_err2)
-        rmse_train = np.sqrt(mse_train)
-        results.append((i, mse_train, rmse_train, mse_test, rmse_test))
-    print(f"{'k':>5} | {'RMSE train':>12} | {'RMSE test':>12}")
-    print("-" * 70)
-    for k, _, rtr, _, rte in results:
-        print(f"{k:>5} | {rtr:>12.4f} | {rte:>12.4f}")
+        rmse_test = np.sqrt(mse_test) 
+        results.append((i, mse_test, rmse_test))
+    print(f"{'k':>5} | {'RMSE':>12}")
+    print("-" * 60)
+    for k, _, rmse_t in results:
+        print(f"{k:>5} | {rmse_t:>12.4f}")
 
-    best = min(results, key = lambda r: r[4])
-    print(f"\nBest k = {best[0]} (RMSE test = {best[4]:.4f})")
+    best = min(results, key = lambda r: r[2])
+    print(f"\nBest k = {best[0]} (RMSE = {best[2]:.4f})")
 
     joblib.dump({
         "name": "KNN",
