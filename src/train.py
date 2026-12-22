@@ -13,7 +13,7 @@ def main():
     scaled[FEATURES] = scaler.fit_transform(cleaned[FEATURES])
     X_train, X_test, y_train, y_test = data_split(scaled)
     
-    karray = [i for i in range(1, 21)]
+    karray = [1, 3, 5, 7, 9, 11, 13, 15, 17, 19, 21, 25, 31, 41, 51]
     results = []
     for i in karray:
         md = KNN(k = i)
