@@ -4,16 +4,19 @@ from function import (FEATURES, MODEL_PATH, OUTPUT_DIRECTION,
                       data_clean, data_split, load_raw_data)
 from KNN import KNN
 import numpy as np
-
+import pandas as pd
+from function import TARGET
 def main():
     raw = load_raw_data()
     cleaned = data_clean(raw) 
     scaler = Scaler()
-    scaled = cleaned.copy()
+    y_scaler = Scaler()
+    scaled = cleaned.astype(float)
     scaled[FEATURES] = scaler.fit_transform(cleaned[FEATURES])
+    scaled[TARGET] = y_scaler.fit_transform(cleaned[TARGET])
     X_train, X_test, y_train, y_test = data_split(scaled)
     
-    karray = [1, 3, 5, 7, 9, 11, 13, 15, 17, 19, 21, 25, 31, 41, 51]
+    karray = [1, 3, 5, 7, 9, 11, 13, 15, 17, 19, 21, 23, 25, 31, 37, 41, 43, 51]
     results = []
     for i in karray:
         md = KNN(k = i)
@@ -34,12 +37,12 @@ def main():
     
     models = KNN(k = best[0])
     result_model = models.fit(X_train, y_train)
-    OUTPUT_DIRECTION.mkdir(exist_ok = True)
     MODEL_PATH.parent.mkdir(parents=True, exist_ok=True)
     joblib.dump({
         "name": "KNN",
         "model": result_model,
         "scaler": scaler,
+        "y_scaler": y_scaler,
         "ranges": {f: (float(cleaned[f].min()), float(cleaned[f].max())) for f in FEATURES},
         "medians": cleaned[FEATURES].median().to_dict(),
     }, MODEL_PATH)
