@@ -22,6 +22,6 @@
 ### Video demo tiến độ
 - Week 01: https://youtu.be/OCqrDpk9cPw?si=19VjQx1DGVs2gpTM
 - Week 02: https://www.youtube.com/watch?v=vYSkrZWhoAA
-- Week 03:
+- Week 03: https://youtu.be/bq_3-puLIPw?si=OmLYIsd8F7zJkuZr
 - Week 04:
 - Week 05:
