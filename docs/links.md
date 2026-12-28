@@ -4,16 +4,12 @@
 
 ### Project report
 - **Weekly progress report:**
-
-[NMCNTT-HousePrediction-WeeklyReportWeek1](https://www.overleaf.com/project/6b0df90ab19df35f15f5b1fc/share#d5c70a9b6e7ea823d8dfdc4d41c5f8cb746108f19459305e)
-
-[NMCNTT-HousePrediction-WeeklyReportWeek2](https://www.overleaf.com/project/6b173568a79ce564a620788f/share#e33a388f976dad5b8e20be4468b1b3f94f85363a7b80b1ab)
-
-[NMCNTT-HousePrediction-WeeklyReportWeek3-4](https://www.overleaf.com/project/6b2b5a219e9be27053c8d417/share#753de7b6d983fe2b633c2e24d90f86869674272799635d17)
-
-- **Final report:** [NMCNTT-HousePrediction-FinalReport]()
+  + [NMCNTT-HousePrediction-WeeklyReportWeek1](https://www.overleaf.com/project/6b0df90ab19df35f15f5b1fc/share#d5c70a9b6e7ea823d8dfdc4d41c5f8cb746108f19459305e)
+  + [NMCNTT-HousePrediction-WeeklyReportWeek2](https://www.overleaf.com/project/6b173568a79ce564a620788f/share#e33a388f976dad5b8e20be4468b1b3f94f85363a7b80b1ab)
+  + [NMCNTT-HousePrediction-WeeklyReportWeek3-4](https://www.overleaf.com/project/6b2b5a219e9be27053c8d417/share#753de7b6d983fe2b633c2e24d90f86869674272799635d17)
+- **Final report:** [NMCNTT-HousePrediction-FinalReport](https://www.overleaf.com/project/6b29d5769e9be27053eabc7c/share#f98f671fef2907c128d754f2d7c2ceb31d82953c4ab42731)
 
 ### Video demo tiến độ
-- Week 01: https://youtu.be/OCqrDpk9cPw?si=19VjQx1DGVs2gpTM
-- Week 02: https://www.youtube.com/watch?v=vYSkrZWhoAA
-- Week 03-04: https://youtu.be/bq_3-puLIPw?si=OmLYIsd8F7zJkuZr
+- Week 01: [https://youtu.be/OCqrDpk9cPw?si=19VjQx1DGVs2gpTM](https://www.youtube.com/watch?v=OCqrDpk9cPw)
+- Week 02: [https://www.youtube.com/watch?v=vYSkrZWhoAA](https://www.youtube.com/watch?v=vYSkrZWhoAA)
+- Week 03-04: [https://youtu.be/bq_3-puLIPw?si=OmLYIsd8F7zJkuZr](https://www.youtube.com/watch?v=bq_3-puLIPw)
