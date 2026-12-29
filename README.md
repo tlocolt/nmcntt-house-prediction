@@ -24,4 +24,4 @@
   + Video demo: [https://youtu.be/bq_3-puLIPw?si=OmLYIsd8F7zJkuZr](https://www.youtube.com/watch?v=bq_3-puLIPw)
 ### Final
   + Report: [NMCNTT-HousePrediction-FinalReport](https://www.overleaf.com/project/6b29d5769e9be27053eabc7c/share#f98f671fef2907c128d754f2d7c2ceb31d82953c4ab42731)
-  + Video demo: []()
+  + Video demo: [https://www.youtube.com/watch?v=L9am4B_TELk](https://www.youtube.com/watch?v=L9am4B_TELk)
