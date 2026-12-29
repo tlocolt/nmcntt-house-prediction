@@ -6,7 +6,7 @@ def inp(pt, isInt = False):
     while True:
         text = input(pt).strip()
         try:
-            value = int(text) if as_int else float(text)
+            value = int(text) if isInt else float(text)
         except ValueError:
             kind = "a whole number" if isInt else "a number"
             print(f"  Invalid input. Please enter {kind}.")
