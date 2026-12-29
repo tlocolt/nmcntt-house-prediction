@@ -36,13 +36,12 @@ def main():
     print(f"\nBest k = {best[0]} (RMSE = {best[2]:.4f})")
     
     models = KNN(k = best[0])
-    result_model = models.fit(X_train, y_train)
+    result_model = models.fit(X_train, cleaned.loc[y_train.index, TARGET])
     MODEL_PATH.parent.mkdir(parents=True, exist_ok=True)
     joblib.dump({
         "name": "KNN",
         "model": result_model,
         "scaler": scaler,
-        "y_scaler": y_scaler,
         "ranges": {f: (float(cleaned[f].min()), float(cleaned[f].max())) for f in FEATURES},
         "medians": cleaned[FEATURES].median().to_dict(),
     }, MODEL_PATH)
